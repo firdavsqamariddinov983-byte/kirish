@@ -1,0 +1,75 @@
+body {
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Tashqi kvadrat (sariq yozuvli joy) */
+.tashqi {
+  width: 400px;
+  height: 400px;
+  background-color: teal;
+  border: 5px solid red;
+  position: relative;
+}
+
+/* Ichki kvadrat (qizil yozuvli joy) */
+.ichki {
+  position: absolute;
+  top: 50px;
+  left: 50px;
+  width: 300px;
+  height: 200px;
+  border: 2px solid black;
+}
+
+/* Matnlar */
+.qizil {
+  color: red;
+  font-size: 24px;
+  text-align: center;
+  margin-top: 80px;
+}
+
+.sariq {
+  color: yellow;
+  font-size: 32px;
+  text-align: center;
+  margin-top: 240px;
+}
+
+/* Raqamlar (50, 150 va hokazo) */
+.raqam {
+  position: absolute;
+  color: yellow;
+  font-weight: bold;
+}
+
+.top {
+  top: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.left {
+  top: 180px;
+  left: 5px;
+}
+
+.right {
+  top: 100px;
+  right: 5px;
+}
+
+.right2 {
+  top: 250px;
+  right: 5px;
+}
+
+.bottom {
+  bottom: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+}
